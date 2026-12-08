@@ -9,7 +9,7 @@ Site statique (HTML/CSS/JS) d'Aziz Maghrab, courtier immobilier résidentiel, RE
 - `en/` : version anglaise
 
 ## À compléter
-1. **Formulaires** : remplacer `VOTRE_ID` (5 endroits) par l'identifiant Formspree.
+1. **Formulaires** : Formspree, formulaire `maejnzwg` (reçoit sur le Gmail d'Aziz).
 2. **Photo** : ajouter `assets/aziz.jpg` et décommenter la balise dans `index.html`.
 3. **Propriétés** : ajouter les inscriptions dans `assets/listings.json` :
    `{"ville":"Gatineau","adresse":"...","prix":"449 900 $","type":"Maison","type_en":"House","chambres":3,"sdb":2,"photo":"https://...","lien":"https://..."}`
